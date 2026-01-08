@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Space Shooter Enterprise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="menu">
+  <h1>Space Shooter</h1>
+  <button onclick="Game.start()">Démarrer</button>
+  <p id="bestScore"></p>
+</div>
+
+<canvas id="gameCanvas" width="400" height="500"></canvas>
+
+<script src="js/core/State.js"></script>
+<script src="js/core/Storage.js"></script>
+
+<script src="js/entities/Player.js"></script>
+<script src="js/entities/Enemy.js"></script>
+<script src="js/entities/Bullet.js"></script>
+
+<script src="js/systems/InputSystem.js"></script>
+<script src="js/systems/CollisionSystem.js"></script>
+<script src="js/systems/RenderSystem.js"></script>
+
+<script src="js/core/Game.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
